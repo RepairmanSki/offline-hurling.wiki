@@ -11,6 +11,10 @@
 ## Rules of Hurling
 ### [The Play](ROH - Play)
 ### [Set Play](ROH - Set Play)
+### [Scores](ROH - Scores)
+### [Technical Fouls](ROH - Technical Fouls)
+### [Aggressive Fouls](ROH - Aggressive Fouls)
+### []()
 ### []()
 ### []()
 ### []()
