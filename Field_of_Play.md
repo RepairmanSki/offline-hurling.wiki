@@ -1,6 +1,6 @@
 ### Pitch Diagram
 
-<a name="ROS_figure01"></a>![Figure 1\. Pitch Diagram](ROS_figure01.jpg)
+<a name="ROS_figure01"></a>![Figure 1\. Pitch Diagram](https://github.com/RepairmanSki/offline-hurling/blob/master/android/src/main/assets/md/ROS_figure01.jpg)
 
 ### Field of Play
 
