@@ -1,8 +1,8 @@
 ## Rules of Specification
 
-### [Field of Play](Field of Play)
+### [Field of Play](Field_of_Play)
 
-### [The Players](The Players)
+### [The Players](The_Players)
 
 ### [Equipment](Equipment)
 
@@ -10,25 +10,25 @@
 
 ## Rules of Control
 
-### [Match Officials](Match Officials)
+### [Match Officials](Match_Officials)
 
 ### [Umpires](Umpires)
 
 ### [Linesmen](Linesmen)
 
-### [Sideline Official](Sideline Official)
+### [Sideline Official](Sideline_Official)
 
 ## Rules of Hurling
 
-### [The Play](ROH - Play)
+### [The Play](ROH-Play)
 
-### [Set Play](ROH - Set Play)
+### [Set Play](ROH-Set_Play)
 
-### [Scores](ROH - Scores)
+### [Scores](ROH-Scores)
 
-### [Technical Fouls](ROH - Technical Fouls)
+### [Technical Fouls](ROH-Technical_Fouls)
 
-### [Aggressive Fouls](ROH - Aggressive Fouls)
+### [Aggressive Fouls](ROH-Aggressive_Fouls)
 
 ### []()
 
