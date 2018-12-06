@@ -50,11 +50,11 @@ The Protocols for the operation and use of the System shall be in accordance wit
 
 (vi) To record playing time, and to extend time in each half for deliberate or incidental delay or to allow for a free - awarded before time had expired - to be taken. Should the defending team commit a further foul before the referee whistles for full-time, he shall further extend the time to permit an additional free to be taken, from which a score can be made, provided no other player of the side taking the free touches the ball.
 
-(vii) To blow the whistle when a foul has been committed or when the ball has goine out of play. To blow the whistle or give a signal to restart play. Once the referee has given a decision and has sounded his whistle to restart play, he shall not alter that decision.
+(vii) To blow the whistle when a foul has been committed or when the ball has gone out of play. To blow the whistle or give a signal to restart play. Once the referee has given a decision and has sounded his whistle to restart play, he shall not alter that decision.
 
 (viii) To indicate the place from which all free kicks or free pucks shall be taken.
 
-(ix) * (a) To caution a player who commits a Cautionalbe Foul/Infraction by taking his name and showing him a Yellow Card.
+(ix) * (a) To caution a player who commits a Cautionable Foul/Infraction by taking his name and showing him a Yellow Card.
 
 * (b) To order off a player who commits a second Cautionable Foul/Infraction by showing him a second Yellow Card followed by showing him a Red Card.
 
@@ -64,6 +64,6 @@ The Protocols for the operation and use of the System shall be in accordance wit
 
 * (e) To order off a player who commits a Cautionable Foul/Infraction and subsequently commits a Cynical Behavior Foul/Infraction in Football by showing him a Black Card, followed by showing him a Red Card.
 
-* (f) To order off a player who commites an Ordering Off Foul/Infraction (other than those specified in (b), (d) and (e) above, by taking his name, if not already taken, and showing him a Red Card.
+* (f) To order off a player who commits an Ordering Off Foul/Infraction (other than those specified in (b), (d) and (e) above, by taking his name, if not already taken, and showing him a Red Card.
 
-(x) To present the ball to the Captain of the winning team at the end of a Provincal or All-Ireland Final.
+(x) To present the ball to the Captain of the winning team at the end of a Provincial or All-Ireland Final.
