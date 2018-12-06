@@ -38,3 +38,12 @@ The Protocols for the operation and use of the System shall be in accordance wit
 
 <a name="ROC-1.2">1.2</a> **DUTIES OF THE REFEREE**
 
+(i) To control the game in accordance with the Playing Rules.
+
+(ii) To receive lists of players, sign them in Irish, and give a copy to the opposing team before the game.
+
+(iii) To obtain the signature, full address, and the club of any player participating in the game, if requested by a captain or responsible team official.
+
+(iv) To report any irregularities in respect of dimensions, markings or unsatisfactory condition of the field of play, and to report any official protect made by a team captain before the game in relation to irregularities in dimensions or markings of the field of play.
+
+(v) To keep a record of scores, the names of players injured, replaced, 
