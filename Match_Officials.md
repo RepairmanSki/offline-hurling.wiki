@@ -31,8 +31,8 @@ The Protocols for the operation and use of the System shall be in accordance wit
 (vii) To terminate a game because of outside interference, or any other serious reason that merits such action.
 
 (viii) To terminate a game, having first given a three minute warning to the captain or official in charge of the team or the players involved, in any of the following circumstances: -
-*(a) A player refusing to leave the field when ordered off, or having been ordered off, rejoins the game;
-*(b) A team or player(s) leaving the field either without the Referee's permission, or refusing to continue playing.
+* (a) A player refusing to leave the field when ordered off, or having been ordered off, rejoins the game;
+* (b) A team or player(s) leaving the field either without the Referee's permission, or refusing to continue playing.
 
 (ix) To order that all players are correctly attired in so far as this is required by Rule.
 
