@@ -4,15 +4,15 @@ Control of the Games shall be entrusted to a Referee, four Umpires and two Lines
 
 A Sideline Official shall be appointed for all Inter-County Senior games.
 
-<a name="ROC-1.1">1.1</a> **Powers of the Referee**
+<a name="ROC-1.1">1.1</a> **POWERS OF THE REFEREE**
 
 The Referee's decision on any question of fact (except as provided for in Rule 7.3 (aa) (1) (vi), Part 1, Official Guide) and in regard to time, shall be final.
 
 The referee shall have the following powers:
 
-(i) To declare the ground or other conditions unsuitable for play after consulting, where feasible, with the Officials in Carge of the fixture.
+(i) To declare the ground or other conditions unsuitable for play after consulting, where feasible, with the Officials in Charge of the fixture.
 
-(ii) To consult with the Umpires and/or Linesmen concerning infringments of the Playing Rules, in particular rough or dangerous play, striking, hitting, or kicking. The Referee may apply the appropriate rule following such consultations.
+(ii) To consult with the Umpires and/or Linesmen concerning infringements of the Playing Rules, in particular rough or dangerous play, striking, hitting, or kicking. The Referee may apply the appropriate rule following such consultations.
 
 (iii) To order a player with an injury involving bleeding to leave the field of play for medical and/or other attention.
 
@@ -23,3 +23,18 @@ This shall include consultation concerning the validity of a score when the Refe
 A Referee or Umpire may seek and/or obtain clarification that a ball has gone between the posts for a point or outside the posts for a wide or 45/65m free, from the Hark-Eye Score Detection System, operating for games played in Croke Park and at other venues approves by Central Council from time to time.
 
 The Protocols for the operation and use of the System shall be in accordance with the specific provisions determined and authorised by the Central Council.
+
+(v) To over-rule a decision of a Linesman or Umpire(s).
+
+(vi) To award a score when the ball has been prevented from going over the goal-line or crossbar by anyone other than a player or the referee.
+
+(vii) To terminate a game because of outside interference, or any other serious reason that merits such action.
+
+(viii) To terminate a game, having first given a three minute warning to the captain or official in charge of the team or the players involved, in any of the following circumstances: -
+*(a) A player refusing to leave the field when ordered off, or having been ordered off, rejoins the game;
+*(b) A team or player(s) leaving the field either without the Referee's permission, or refusing to continue playing.
+
+(ix) To order that all players are correctly attired in so far as this is required by Rule.
+
+<a name="ROC-1.2">1.2</a> **DUTIES OF THE REFEREE**
+
