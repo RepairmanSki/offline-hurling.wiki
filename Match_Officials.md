@@ -54,7 +54,7 @@ The Protocols for the operation and use of the System shall be in accordance wit
 
 (viii) To indicate the place from which all free kicks or free pucks shall be taken.
 
-(ix) * (a) To caution a player who commits a Cautionable Foul/Infraction by taking his name and showing him a Yellow Card.
+(ix) (a) To caution a player who commits a Cautionable Foul/Infraction by taking his name and showing him a Yellow Card.
 
 * (b) To order off a player who commits a second Cautionable Foul/Infraction by showing him a second Yellow Card followed by showing him a Red Card.
 
