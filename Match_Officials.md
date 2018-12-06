@@ -46,4 +46,24 @@ The Protocols for the operation and use of the System shall be in accordance wit
 
 (iv) To report any irregularities in respect of dimensions, markings or unsatisfactory condition of the field of play, and to report any official protect made by a team captain before the game in relation to irregularities in dimensions or markings of the field of play.
 
-(v) To keep a record of scores, the names of players injured, replaced, 
+(v) To keep a record of scores, the names of players injured, replaced, substitutes taking part, temporary substitutes under **Rule 1.5 (b) Injuries Blood**, any instance of late fielding or of exceeding the half-time interval, and the intrusion of unauthorised persons onto the field of play.
+
+(vi) To record playing time, and to extend time in each half for deliberate or incidental delay or to allow for a free - awarded before time had expired - to be taken. Should the defending team commit a further foul before the referee whistles for full-time, he shall further extend the time to permit an additional free to be taken, from which a score can be made, provided no other player of the side taking the free touches the ball.
+
+(vii) To blow the whistle when a foul has been committed or when the ball has goine out of play. To blow the whistle or give a signal to restart play. Once the referee has given a decision and has sounded his whistle to restart play, he shall not alter that decision.
+
+(viii) To indicate the place from which all free kicks or free pucks shall be taken.
+
+(ix) * (a) To caution a player who commits a Cautionalbe Foul/Infraction by taking his name and showing him a Yellow Card.
+
+* (b) To order off a player who commits a second Cautionable Foul/Infraction by showing him a second Yellow Card followed by showing him a Red Card.
+
+* (c) A Caution (Yellow Card) issued in Normal Time shall not carry over into Extra Time, where played.
+
+* (d) To order off a player who commits a Cynical Behaviour Foul/Infraction in Football by taking his name and showing him a Black Card.
+
+* (e) To order off a player who commits a Cautionable Foul/Infraction and subsequently commits a Cynical Behavior Foul/Infraction in Football by showing him a Black Card, followed by showing him a Red Card.
+
+* (f) To order off a player who commites an Ordering Off Foul/Infraction (other than those specified in (b), (d) and (e) above, by taking his name, if not already taken, and showing him a Red Card.
+
+(x) To present the ball to the Captain of the winning team at the end of a Provincal or All-Ireland Final.
