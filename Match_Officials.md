@@ -67,3 +67,16 @@ The Protocols for the operation and use of the System shall be in accordance wit
 * (f) To order off a player who commits an Ordering Off Foul/Infraction (other than those specified in (b), (d) and (e) above, by taking his name, if not already taken, and showing him a Red Card.
 
 (x) To present the ball to the Captain of the winning team at the end of a Provincial or All-Ireland Final.
+
+<a name="ROC-1.3">1.3</a> **COMMENCING PLAY**
+
+(i) The Referee shall toss a coin for choice of ends in the presence of the team captains. This procedure shall be repeated for Extra Time, where played.
+
+(ii) Two Players from each team shall stand one behind the other on their own defensive side of the halfway line, and shall face the referee, for the throw in.
+
+(iii) The Referee, facing the Players, shall throw in the ball over the heads of the players (Football) and along the ground between the players (Hurling).
+
+(iv) Regulations (ii) and (iii) above shall also apply for the start of the second half.
+
+<a name="ROC-1.4">1.4</a> **ENTRY TO FIELD OF PLAY/INCURSIONS**
+
