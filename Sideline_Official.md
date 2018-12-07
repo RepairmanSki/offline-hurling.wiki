@@ -2,7 +2,7 @@
 
 A Sideline Official shall officiate at Inter-County Senior games.
 
-<a name="ROC-4.1">**4.1**</a> Duties of Sideline Official
+<a name="ROC-4.1">**4.1**</a> **Duties of Sideline Official**
 
 * (a) To receive substitution notes giving the name and number or temporary substitute and the name and number of the player being substituted or replaced.
 * (b) To record and report all substitutions and temporary substitutions made during a game to the Referee for inclusion in the match report. 
