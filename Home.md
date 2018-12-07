@@ -18,6 +18,8 @@
 
 ### [Sideline Official](Sideline_Official)
 
+### [Limitation of Legal Liability] (Limitation_of_Legal_Liability)
+
 ## Rules of Hurling
 
 ### [The Play](ROH-Play)
