@@ -121,60 +121,6 @@ The Report should contain:-
 * Breaches of the Match Regulations, as reported by the Sideline Official.
 Any errors/omissions in respect of the above shall not invalidate the Report as a whole.
 
-### RULE 2 - UMPIRES
-
-There shall be two goal umpires at each end of the field of play. An Umpire shall stand outside each goalpost and behind the endline. The umpires shall remain at the same end for the duration of the game.
-
-<a name="ROC-2.1">**2.1**</a> **POWERS OF UMPIRES**
-
-The Umpires shall decide if a score is made, or if the ball has crossed the endline for a wide, or for a 45m or 65m free, subject to Rule 1.1 (v) above.
-
-<a name="ROC-2.2">**2.2**</a> **DUTIES OF UMPIRES**
-
-(i) The Umpires shall signal their decisions as follows:
-* (a) A 45m free in Football or a 65m free in Hurling by raising their arm upright, and then pointing directly infield, at the place where the ball passed over the endline.
-
-* (b) A wide by crossing both arms above the head.
-
-* (c) A score by raising a green flag for a goal or a white flag for a point, in front of the scoring space.
-
-* (d) A decision to disallow a score by crossing the flags at the center of the scoring space.
-
-(ii) The Umpires shall bring to the notice of the referee, during a break in play, any instances of foul play in particular, rough or dangerous play, striking, hitting, or kicking, or unauthorised incursions onto the field of play, which have not been noticed by the Referee.
-
-### RULE 3 - LINESMEN
-
-There shall be one Linesman on each sideline. Linesmen shall change sides at half-time. However, failure to do so will not affect the result of the game.
-
-<a name="ROC-3.1">**3.1**</a> **DUTIES OF THE LINESMEN
-
-(i) The Linesmen shall indicate by flag signal:
-* (a) when and where a ball crosses the sideline,
-* (b) which side is entitled to the sidleine kick or puck, and
-* (c) where the kick or puck is to be taken from.
-
-(ii) When a ball is played across a sideline by opposing players simultaneously, or when the linesman is unsure whch team played the ball over the sideline, the Linesmen shall so signal.
-
-The Referee, facing the players, shall throw in the ball between one Player of each Team, 13m from the sideline, directly infield from where the ball crossed the sideline.
-
-(iii) A Linesmen's decision is subject to Rule 1.1 (v) above.
-
-(iv) The Linesmen, where neutral, shall control the operation of the SUbstitution Zone, and shall assist the referee in regard to the introduction of substitutes, and of temporary substitutes under Rule 1.5 (b) Injuries: Blood. Where linesmen are not neutral, these functions shall be controlled by the Referee.
-
-(v) The Linesmen shall bring to the attention of the Referee, during a break in play, any instances of foul play, in particular rough or dangerous play, striking hitting, or kicking, or unauthorised incursions onto the field of play, which have not been noticed by the Referee. They may also, if requested by the Referee, assist in determining the validity of a score.
-
-### RULE 4 - SIDELINE OFFICIAL
-
-A Sideline Official shall officiate at Inter-County Senior games.
-
-<a name="ROC-4.1">**4.1**</a> Duties of Sideline Official
-
-* (a) To receive substitution notes giving the name and number or temporary substitute and the name and number of the player being substituted or replaced.
-* (b) To record and report all substitutions and temporary substitutions made during a game to the Referee for inclusion in the match report. 
-* (c) To display by means of electronic or manual board the numbers of Players being substituted.
-* (d) To display by means of electronic or manual board the additional amount of time, if any, which will be played at the end of each half, as indicated by the Referee to the Linesman.
-* (e) To monitor and report breaches of the Match Regulations.
-
 ### RULE 5 - LIMITATION OF LEGAL LIABILITY
 
 These Rules shall not impose on any Referee, Linesman, Umpire, Sideline Official, Team Official or Unity any legal duty of care or legal responsibility (which duty shall remain with individual Players and, if relevant, Parents, Guardians or other persons legally responsible for them).
