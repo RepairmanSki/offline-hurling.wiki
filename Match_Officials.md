@@ -36,7 +36,7 @@ The Protocols for the operation and use of the System shall be in accordance wit
 
 (ix) To order that all players are correctly attired in so far as this is required by Rule.
 
-<a name="ROC-1.2">1.2</a> **DUTIES OF THE REFEREE**
+<a name="ROC-1.2">**1.2**</a> **DUTIES OF THE REFEREE**
 
 (i) To control the game in accordance with the Playing Rules.
 
@@ -68,7 +68,7 @@ The Protocols for the operation and use of the System shall be in accordance wit
 
 (x) To present the ball to the Captain of the winning team at the end of a Provincial or All-Ireland Final.
 
-<a name="ROC-1.3">1.3</a> **COMMENCING PLAY**
+<a name="ROC-1.3">**1.3**</a> **COMMENCING PLAY**
 
 (i) The Referee shall toss a coin for choice of ends in the presence of the team captains. This procedure shall be repeated for Extra Time, where played.
 
@@ -78,16 +78,45 @@ The Protocols for the operation and use of the System shall be in accordance wit
 
 (iv) Regulations (ii) and (iii) above shall also apply for the start of the second half.
 
-<a name="ROC-1.4">1.4</a> **ENTRY TO FIELD OF PLAY/INCURSIONS**
+<a name="ROC-1.4">**1.4**</a> **ENTRY TO FIELD OF PLAY/INCURSIONS**
 
 One Team Official (Maor Foirne, who is an assistant to the Bainisteoir), may move alongside the sidelines and enter the field of play, as specified hereunder, to make changes and/or to give instructions to players.
 
 The Maor Foirne shall enter the field of play through the Substitution Zone and only when the ball has gone out of play following a score or a 'wide' or during a stoppage in play which is called by the Referee for medical attention to an injured player.
 
-This named official shall wear a yellow or tengerine coloured bib/distinctive top which shall have "MAOR FOIRNE" in clear large letters. The Committee-in-Charge shall determine and notify the colour to be used by each Maor Foirne.
+This named official shall wear a yellow or tangerine coloured bib/distinctive top which shall have "MAOR FOIRNE" in clear large letters. The Committee-in-Charge shall determine and notify the colour to be used by each Maor Foirne.
 
 The Maor Foirne may not act as a water carrier or hurley carrier. A Selector is permitted to act as Maor Foirne. The Maor Foirne shall not be a listed member of the Team Panel.
 
 The Referee may give his permission to a Team Medical Officer or one authorised official to enter the Field of Play to examine an injured player.
 
-<a name="ROC-1.5">1.5</a> **INJURIES**
+<a name="ROC-1.5">**1.5**</a> **INJURIES**
+
+**(a) Injuries: General -** Play shall not be stopped for injury to a player, except in exceptional circumstances to enable a seriously injured player to be treated on the field or removed from the field of play. All other Injuries shall be treated off the field of play.
+
+**(b) Injuries: Blood -** A player who is bleeding or who has blood on any part of his body, playing attire or playing equipment, as a result of an injury sustained during play, shall on the instruction of the Referee, immediately leave the field of play to receive medical and/or other attention. He shall not be allowed to return to the field of play until the bleeding has stopped, all blood has been cleaned off and, where possible, the injured area has been covered, any blood-stained playing attire has been replaced and any blood-stained equipment has been fully cleaned. In that circumstance, a Temporary Substitute may be used, and the following acts shall not count as substitutions under Rule 2.4 (i) and (ii), Rules of Specification.
+
+* (1) The use of the Temporary Substitute for a player instructed to leave the field of under the Rule.
+
+* (2) The return to the field of play of the injured (blood) player as a direct replacement for the Temporary Substitute.
+
+* (3) The return to the field of play of the injured (blood) player as a replacement for any other player if the Temporary Substitute has previously been sent off or substituted.
+
+<a name="ROC-1.6">**1.6**</a> **REPORT OF THE REFEREE**
+
+The Referee shall normally submit his report, together with a copy of each team's list(s) (as specified in Rule 2.5, Rules of Specification.), within a period of three days of the game, to the Committee or Council in Charge. When the Committee in Charge deems it necessary, the report shall be submitted within 24 hours.
+
+The Report should contain:-
+
+* The result of the game.
+* The names of the Umpires and Linesmen.
+* The time each team took the field.
+* The time the game started.
+* If the interval was exceeded, a statement of the reason.
+* The names of the players injured, replaced, and substitutes taking part.
+* The name(s) of temporary substitutes under 1.5 (b) Injuries: Blood.
+* The names of players cautioned or ordered off, and the exact reason(s).
+* The name of any official or spectator who interfered during the course of the game.
+* Any other breaches of the regulations.
+* Breaches of the Match Regulations, as reported by the Sideline Official.
+Any errors/omissions in respect of the above shall not invalidate the Report as a whole.
