@@ -4,7 +4,7 @@ Control of the Games shall be entrusted to a Referee, four Umpires and two Lines
 
 A Sideline Official shall be appointed for all Inter-County Senior games.
 
-<a name="ROC-1.1">1.1</a> **POWERS OF THE REFEREE**
+<a name="ROC-1.1">**1.1**</a> **POWERS OF THE REFEREE**
 
 The Referee's decision on any question of fact (except as provided for in Rule 7.3 (aa) (1) (vi), Part 1, Official Guide) and in regard to time, shall be final.
 
