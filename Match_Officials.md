@@ -80,3 +80,14 @@ The Protocols for the operation and use of the System shall be in accordance wit
 
 <a name="ROC-1.4">1.4</a> **ENTRY TO FIELD OF PLAY/INCURSIONS**
 
+One Team Official (Maor Foirne, who is an assistant to the Bainisteoir), may move alongside the sidelines and enter the field of play, as specified hereunder, to make changes and/or to give instructions to players.
+
+The Maor Foirne shall enter the field of play through the Substitution Zone and only when the ball has gone out of play following a score or a 'wide' or during a stoppage in play which is called by the Referee for medical attention to an injured player.
+
+This named official shall wear a yellow or tengerine coloured bib/distinctive top which shall have "MAOR FOIRNE" in clear large letters. The Committee-in-Charge shall determine and notify the colour to be used by each Maor Foirne.
+
+The Maor Foirne may not act as a water carrier or hurley carrier. A Selector is permitted to act as Maor Foirne. The Maor Foirne shall not be a listed member of the Team Panel.
+
+The Referee may give his permission to a Team Medical Officer or one authorised official to enter the Field of Play to examine an injured player.
+
+<a name="ROC-1.5">1.5</a> **INJURIES**
