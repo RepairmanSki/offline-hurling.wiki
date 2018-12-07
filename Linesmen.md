@@ -2,7 +2,7 @@
 
 There shall be one Linesman on each sideline. Linesmen shall change sides at half-time. However, failure to do so will not affect the result of the game.
 
-<a name="ROC-3.1">**3.1**</a> **DUTIES OF THE LINESMEN
+<a name="ROC-3.1">**3.1**</a> **DUTIES OF THE LINESMEN**
 
 (i) The Linesmen shall indicate by flag signal:
 * (a) when and where a ball crosses the sideline,
