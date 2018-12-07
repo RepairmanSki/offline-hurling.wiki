@@ -161,5 +161,20 @@ The Referee, facing the players, shall throw in the ball between one Player of e
 
 (iv) The Linesmen, where neutral, shall control the operation of the SUbstitution Zone, and shall assist the referee in regard to the introduction of substitutes, and of temporary substitutes under Rule 1.5 (b) Injuries: Blood. Where linesmen are not neutral, these functions shall be controlled by the Referee.
 
-(v) The Linesmen shall bring to the attention of the Referee, during a break in play, any instances of foul play, in particular rough or dangerous play, striking hitting, or kicking, or unauthorised incursions onto the field of play, which have not been notcied by the Referee. They may also, if requested by the Referee, assist in determining the validity of a score.
+(v) The Linesmen shall bring to the attention of the Referee, during a break in play, any instances of foul play, in particular rough or dangerous play, striking hitting, or kicking, or unauthorised incursions onto the field of play, which have not been noticed by the Referee. They may also, if requested by the Referee, assist in determining the validity of a score.
 
+### RULE 4 - SIDELINE OFFICIAL
+
+A Sideline Official shall officiate at Inter-County Senior games.
+
+<a name="ROC-4.1">**4.1**</a> Duties of Sideline Official
+
+* (a) To receive substitution notes giving the name and number or temporary substitute and the name and number of the player being substituted or replaced.
+* (b) To record and report all substitutions and temporary substitutions made during a game to the Referee for inclusion in the match report. 
+* (c) To display by means of electronic or manual board the numbers of Players being substituted.
+* (d) To display by means of electronic or manual board the additional amount of time, if any, which will be played at the end of each half, as indicated by the Referee to the Linesman.
+* (e) To monitor and report breaches of the Match Regulations.
+
+### RULE 5 - LIMITATION OF LEGAL LIABILITY
+
+These Rules shall not impose on any Referee, Linesman, Umpire, Sideline Official, Team Official or Unity any legal duty of care or legal responsibility (which duty shall remain with individual Players and, if relevant, Parents, Guardians or other persons legally responsible for them).
