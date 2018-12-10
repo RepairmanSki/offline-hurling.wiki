@@ -44,7 +44,7 @@ The Protocols for the operation and use of the System shall be in accordance wit
 
 (iii) To obtain the signature, full address, and the club of any player participating in the game, if requested by a captain or responsible team official.
 
-(iv) To report any irregularities in respect of dimensions, markings or unsatisfactory condition of the field of play, and to report any official protect made by a team captain before the game in relation to irregularities in dimensions or markings of the field of play.
+(iv) To report any irregularities in respect of dimensions, markings or unsatisfactory condition of the field of play, and to report any official protest made by a team captain before the game in relation to irregularities in dimensions or markings of the field of play.
 
 (v) To keep a record of scores, the names of players injured, replaced, substitutes taking part, temporary substitutes under **Rule 1.5 (b) Injuries Blood**, any instance of late fielding or of exceeding the half-time interval, and the intrusion of unauthorised persons onto the field of play.
 
