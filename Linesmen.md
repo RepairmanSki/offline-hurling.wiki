@@ -15,6 +15,6 @@ The Referee, facing the players, shall throw in the ball between one Player of e
 
 (iii) A Linesmen's decision is subject to Rule 1.1 (v) above.
 
-(iv) The Linesmen, where neutral, shall control the operation of the SUbstitution Zone, and shall assist the referee in regard to the introduction of substitutes, and of temporary substitutes under Rule 1.5 (b) Injuries: Blood. Where linesmen are not neutral, these functions shall be controlled by the Referee.
+(iv) The Linesmen, where neutral, shall control the operation of the Substitution Zone, and shall assist the referee in regard to the introduction of substitutes, and of temporary substitutes under Rule 1.5 (b) Injuries: Blood. Where linesmen are not neutral, these functions shall be controlled by the Referee.
 
 (v) The Linesmen shall bring to the attention of the Referee, during a break in play, any instances of foul play, in particular rough or dangerous play, striking hitting, or kicking, or unauthorised incursions onto the field of play, which have not been noticed by the Referee. They may also, if requested by the Referee, assist in determining the validity of a score.
