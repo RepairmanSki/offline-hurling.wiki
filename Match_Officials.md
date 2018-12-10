@@ -74,6 +74,8 @@ The Protocols for the operation and use of the System shall be in accordance wit
 
 (ii) Two Players from each team shall stand one behind the other on their own defensive side of the halfway line, and shall face the referee, for the throw in.
 
+The other Players, shall be in their respective positions behind the 45m line (Football) or 65m line (Hurling).
+
 (iii) The Referee, facing the Players, shall throw in the ball over the heads of the players (Football) and along the ground between the players (Hurling).
 
 (iv) Regulations (ii) and (iii) above shall also apply for the start of the second half.
