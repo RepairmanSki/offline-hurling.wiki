@@ -121,6 +121,7 @@ The Report should contain:-
 * The name of any official or spectator who interfered during the course of the game.
 * Any other breaches of the regulations.
 * Breaches of the Match Regulations, as reported by the Sideline Official.
+
 Any errors/omissions in respect of the above shall not invalidate the Report as a whole.
 
 ### RULE 5 - LIMITATION OF LEGAL LIABILITY
