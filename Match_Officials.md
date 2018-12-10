@@ -46,7 +46,7 @@ The Protocols for the operation and use of the System shall be in accordance wit
 
 (iv) To report any irregularities in respect of dimensions, markings or unsatisfactory condition of the field of play, and to report any official protest made by a team captain before the game in relation to irregularities in dimensions or markings of the field of play.
 
-(v) To keep a record of scores, the names of players injured, replaced, substitutes taking part, temporary substitutes under **Rule 1.5 (b) Injuries Blood**, any instance of late fielding or of exceeding the half-time interval, and the intrusion of unauthorised persons onto the field of play.
+(v) To keep a record of scores, the names of players injured, replaced, substitutes taking part, temporary substitutes under Rule 1.5 (b) Injuries : Blood, any instance of late fielding or of exceeding the half-time interval, and the intrusion of unauthorised persons onto the field of play.
 
 (vi) To record playing time, and to extend time in each half for deliberate or incidental delay or to allow for a free - awarded before time had expired - to be taken. Should the defending team commit a further foul before the referee whistles for full-time, he shall further extend the time to permit an additional free to be taken, from which a score can be made, provided no other player of the side taking the free touches the ball.
 
