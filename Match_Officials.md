@@ -12,7 +12,7 @@ The referee shall have the following powers:
 
 (i) To declare the ground or other conditions unsuitable for play after consulting, where feasible, with the Officials in Charge of the fixture.
 
-(ii) To consult with the Umpires and/or Linesmen concerning infringements of the Playing Rules, in particular rough or dangerous play, striking, hitting, or kicking. The Referee may apply the appropriate rule following such consultations.
+(ii) To consult with the Umpires and/or Linesmen concerning infringements of the Playing Rules, in particular rough or dangerous play, striking, hitting or kicking. The Referee may apply the appropriate rule following such consultations.
 
 (iii) To order a player with an injury involving bleeding to leave the field of play for medical and/or other attention.
 
