@@ -62,9 +62,9 @@ The Protocols for the operation and use of the System shall be in accordance wit
 
 * (d) To order off a player who commits a Cynical Behaviour Foul/Infraction in Football by taking his name and showing him a Black Card.
 
-* (e) To order off a player who commits a Cautionable Foul/Infraction and subsequently commits a Cynical Behavior Foul/Infraction in Football by showing him a Black Card, followed by showing him a Red Card.
+* (e) To order off a player who commits a Cautionable Foul/Infraction and subsequently commits a Cynical Behavior Foul/Infraction in Football by showing him a Black Card , followed by showing him a Red Card.
 
-* (f) To order off a player who commits an Ordering Off Foul/Infraction (other than those specified in (b), (d) and (e) above, by taking his name, if not already taken, and showing him a Red Card.
+* (f) To order off a player who commits an Ordering Off Foul/Infraction (other than those specified in (b), (d) and (e) above, by taking his name , if not already taken, and showing him a Red Card.
 
 (x) To present the ball to the Captain of the winning team at the end of a Provincial or All-Ireland Final.
 
